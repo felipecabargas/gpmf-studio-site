@@ -43,13 +43,12 @@
           <p class="hero-meta">Free. Runs on your computer. Nothing is uploaded. <span class="version">Latest: <span data-version-badge>v0.1.0</span></span></p>
         </div>
 
-        <figure class="instrument" aria-label="Interactive example of a GPS track and acceleration data, using sample data">
+        <figure class="instrument" aria-label="Interactive GPS track, speed and lateral g from a real lap at the Nürburgring">
           <div class="inst-top">
-            <span class="file">GX010417.MP4</span>
+            <span class="file">GS010245.360</span>
             <span class="readout"><span data-r="t">0:00.0</span> · <span data-r="v">0</span> km/h</span>
           </div>
           <svg class="map" viewBox="0 0 400 230" role="img" aria-label="GPS track">
-            <g class="contours"></g>
             <path class="track-shadow" />
             <path class="track" />
             <circle class="dot-halo" r="9" />
@@ -62,7 +61,7 @@
               <path class="s-lon" />
               <line class="cursor" x1="0" x2="0" y1="0" y2="110" />
             </svg>
-            <div class="legend"><span class="k-lat">Lateral g</span><span class="k-lon">Braking / accel g</span><span class="hint">Drag to scrub</span></div>
+            <div class="legend"><span class="k-lon">Speed</span><span class="k-lat">Lateral g</span><span class="hint">Drag to scrub</span></div>
           </div>
           <div class="export">
             <div class="tabs" role="tablist">
@@ -72,7 +71,7 @@
             </div>
             <pre class="code" data-export></pre>
           </div>
-          <figcaption>Sample data. Drag across the chart to move along the track.</figcaption>
+          <figcaption>A real lap: an F4 on the Nürburgring Müllenbach loop, 29 October 2026, read from the GoPro MAX file. Drag across the chart to move along the track.</figcaption>
         </figure>
       </div>
     </section>
@@ -81,7 +80,7 @@
       <div class="container two-col">
         <div>
           <h2>What's inside a GoPro file</h2>
-          <p class="lead">GoPro stores telemetry in a format called GPMF, next to the video and audio. Media players ignore it. GPMF Studio lists every stream it finds, with its sample rate and duration, so you can see exactly what your camera recorded.</p>
+          <p class="lead">GoPro stores telemetry in a format called <a href="https://github.com/gopro/gpmf-parser">GPMF</a>, next to the video and audio. Media players ignore it. GPMF Studio lists every stream it finds, with its sample rate and duration, so you can see exactly what your camera recorded.</p>
         </div>
         <table class="streams">
           <thead><tr><th>Stream</th><th>What it is</th></tr></thead>
@@ -179,7 +178,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 <a href="https://cabargas.com">Felipe Cabargas</a>. <a href="license.html">License and privacy</a>.</p>
+      <p>© 2026 <a href="https://cabargas.com">Felipe Cabargas</a>. <a href="license.html">License and privacy</a>. Telemetry parsing by <a href="https://github.com/JuanIrache/gopro-telemetry">gopro-telemetry</a>.</p>
       <p><a href="mailto:apps@cabargas.com">apps@cabargas.com</a></p>
     </div>
   </footer>
